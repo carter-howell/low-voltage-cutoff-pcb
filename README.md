@@ -2,13 +2,13 @@
 
 Status: Tested prototype / PCB design project
 
-This project is a low-voltage cutoff board designed to protect a 3S lithium battery system by disconnecting the load near a target cutoff threshold. It uses an LM393 comparator, TL431 voltage reference, MOSFET load switching, and a reinforced high-current path for robotics power applications.
+I designed this low-voltage cutoff board to protect a 3S lithium battery system by disconnecting the load near a target cutoff threshold. It uses an LM393 comparator, TL431 voltage reference, MOSFET load switching, and a reinforced high-current path for robotics power applications.
 
 ![3D render of the low-voltage cutoff PCB](media/WALLEBMSPCB3DView.png)
 
 ## Overview
 
-The board was developed for battery-powered robotics work where the battery should not rely only on firmware for low-voltage protection. The circuit compares a divided battery voltage against a stable reference and switches the load off when the pack voltage falls below the design threshold.
+I developed the board for battery-powered robotics work where the battery should not rely only on firmware for low-voltage protection. The circuit compares a divided battery voltage against a stable reference and switches the load off when the pack voltage falls below the design threshold.
 
 ## Design Goals
 
@@ -20,9 +20,9 @@ The board was developed for battery-powered robotics work where the battery shou
 
 ## Electrical Design
 
-The circuit uses an LM393 comparator to compare the battery-divider voltage to a TL431 reference. A 27 kOhm / 10 kOhm divider sets the trip point near 9.7 V for a 3S pack. The comparator output drives a P-channel MOSFET switching stage to disconnect the load.
+I used an LM393 comparator to compare the battery-divider voltage to a TL431 reference. A 27 kOhm / 10 kOhm divider sets the trip point near 9.7 V for a 3S pack. The comparator output drives a P-channel MOSFET switching stage to disconnect the load.
 
-Pull-up and pull-down resistors were added during revision work to improve switching behavior. The assembled PCB also uses 12 AWG wire reinforcement on the high-current path because the original trace width was closer to a 6 A current path than the roughly 12 A target.
+I added pull-up and pull-down resistors during revision work to improve switching behavior. The assembled PCB also uses 12 AWG wire reinforcement on the high-current path because the original trace width was closer to a 6 A current path than the roughly 12 A target.
 
 ![Low-voltage cutoff schematic](media/WALLEBMSSchematic.png)
 
@@ -30,7 +30,7 @@ Pull-up and pull-down resistors were added during revision work to improve switc
 
 ## Prototyping
 
-The circuit was tested on a breadboard first, then rebuilt on perfboard before ordering the PCB. That process helped verify the threshold concept, resistor choices, comparator behavior, and load-switching approach before the manufactured board was assembled.
+I tested the circuit on a breadboard first, then rebuilt it on perfboard before ordering the PCB. That process helped verify the threshold concept, resistor choices, comparator behavior, and load-switching approach before I assembled the manufactured board.
 
 ![Breadboard prototype](media/LVDBreadBoard.jpeg)
 
@@ -40,7 +40,7 @@ The circuit was tested on a breadboard first, then rebuilt on perfboard before o
 
 ## PCB Assembly
 
-The PCB was designed in EasyEDA and ordered through JLCPCB. It includes terminal blocks for battery/load wiring, an IC socket for the comparator, and accessible reference points for possible future microcontroller voltage monitoring.
+I designed the PCB in EasyEDA and ordered it through JLCPCB. It includes terminal blocks for battery/load wiring, an IC socket for the comparator, and accessible reference points for possible future microcontroller voltage monitoring.
 
 ![Unpopulated PCB](media/LVDPCBEmpty.jpeg)
 
@@ -50,7 +50,7 @@ The PCB was designed in EasyEDA and ordered through JLCPCB. It includes terminal
 
 ## Parts
 
-The design centers on:
+My design centers on:
 
 - LM393 comparator
 - TL431 voltage reference
@@ -64,7 +64,7 @@ The design centers on:
 
 ## Validation Status
 
-The breadboard and perfboard stages were used to validate the comparator threshold and switching behavior before the PCB was assembled. The project page documents a cutoff target near 9.7 V and the later current-path reinforcement.
+I used the breadboard and perfboard stages to validate the comparator threshold and switching behavior before assembling the PCB. The project page documents a cutoff target near 9.7 V and the later current-path reinforcement.
 
 More complete documentation should eventually add a measured test table with supply voltage sweeps, cutoff/reconnect behavior, load current, thermal observations, and test-equipment details.
 
