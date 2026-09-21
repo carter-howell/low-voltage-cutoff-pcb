@@ -66,9 +66,7 @@ My design centers on:
 
 I used the breadboard and perfboard stages to validate the comparator threshold and switching behavior before assembling the manufactured PCB. The completed board worked as intended, and the project page documents a cutoff target near 9.7 V and the later current-path reinforcement.
 
-More complete documentation should eventually add a measured test table with supply voltage sweeps, cutoff/reconnect behavior, load current, thermal observations, and test-equipment details.
-
-## What This Demonstrates
+## Project Work
 
 - Analog threshold design for battery protection
 - Comparator and voltage-reference use
@@ -78,7 +76,7 @@ More complete documentation should eventually add a measured test table with sup
 - Breadboard, perfboard, and PCB revision path
 - Practical current-path debugging and reinforcement
 
-## Documentation Improvements
+## Still To Document
 
 - Add a formal measured cutoff-voltage table.
 - Document reconnect behavior and hysteresis, if present.
