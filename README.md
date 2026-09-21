@@ -1,8 +1,8 @@
 # Low-Voltage Cutoff PCB
 
-Status: Tested prototype / PCB design project
+Status: Completed and working PCB
 
-I designed this low-voltage cutoff board to protect a 3S lithium battery system by disconnecting the load near a target cutoff threshold. It uses an LM393 comparator, TL431 voltage reference, MOSFET load switching, and a reinforced high-current path for robotics power applications.
+I designed, assembled, and tested this low-voltage cutoff board to protect a 3S lithium battery system by disconnecting the load near a target cutoff threshold. It uses an LM393 comparator, TL431 voltage reference, MOSFET load switching, and a reinforced high-current path for robotics power applications.
 
 ![3D render of the low-voltage cutoff PCB](media/WALLEBMSPCB3DView.png)
 
@@ -64,7 +64,7 @@ My design centers on:
 
 ## Validation Status
 
-I used the breadboard and perfboard stages to validate the comparator threshold and switching behavior before assembling the PCB. The project page documents a cutoff target near 9.7 V and the later current-path reinforcement.
+I used the breadboard and perfboard stages to validate the comparator threshold and switching behavior before assembling the manufactured PCB. The completed board worked as intended, and the project page documents a cutoff target near 9.7 V and the later current-path reinforcement.
 
 More complete documentation should eventually add a measured test table with supply voltage sweeps, cutoff/reconnect behavior, load current, thermal observations, and test-equipment details.
 
@@ -78,7 +78,7 @@ More complete documentation should eventually add a measured test table with sup
 - Breadboard, perfboard, and PCB revision path
 - Practical current-path debugging and reinforcement
 
-## Future Improvements
+## Documentation Improvements
 
 - Add a formal measured cutoff-voltage table.
 - Document reconnect behavior and hysteresis, if present.
