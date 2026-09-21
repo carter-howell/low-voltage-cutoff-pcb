@@ -72,7 +72,7 @@ I used the breadboard and perfboard stages to validate the comparator threshold 
 - Comparator and voltage-reference use
 - MOSFET load switching
 - Schematic capture and PCB layout in EasyEDA
-- JLCPCB manufacturing workflow
+- PCB ordering through JLCPCB and hand assembly
 - Breadboard, perfboard, and PCB revision path
 - Practical current-path debugging and reinforcement
 
