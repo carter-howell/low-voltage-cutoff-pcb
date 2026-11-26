@@ -66,24 +66,6 @@ My design centers on:
 
 I used the breadboard and perfboard stages to validate the comparator threshold and switching behavior before assembling the manufactured PCB. The completed board worked as intended, and the project page documents a cutoff target near 9.7 V and the later current-path reinforcement.
 
-## Project Work
-
-- Analog threshold design for battery protection
-- Comparator and voltage-reference use
-- MOSFET load switching
-- Schematic capture and PCB layout in EasyEDA
-- PCB ordering through JLCPCB and hand assembly
-- Breadboard, perfboard, and PCB revision path
-- Practical current-path debugging and reinforcement
-
-## Still To Document
-
-- Add a formal measured cutoff-voltage table.
-- Document reconnect behavior and hysteresis, if present.
-- Add board dimensions and copper/current-path notes.
-- Export schematic and PCB PDFs from EasyEDA.
-- Add a revision history for future board versions.
-
 ## Portfolio
 
 Portfolio page: [Low-Voltage Cutoff PCB](https://wchowellarchive.web.app/Projects/LowVoltageCuttoff/LVD.html)
